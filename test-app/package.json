@@ -46,7 +46,7 @@
     "decorator-transforms": "^2.3.2",
     "ember-qunit": "^9.0.4",
     "ember-source": "^7.0.0",
-    "ember-strict-application-resolver": "^0.1.0",
+    "ember-strict-application-resolver": "^0.2.0",
     "qunit": "^2.25.0",
     "qunit-dom": "^3.5.0",
     "qunit-theme-ember": "^1.0.0",
